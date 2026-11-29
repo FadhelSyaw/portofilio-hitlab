@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio | HITLAB</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigasi -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">PortofolioKu</div>
+      <ul class="nav-links">
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#projects">Proyek</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+      <!-- Tombol Dark Mode -->
+      <button id="theme-toggle" class="theme-btn" aria-label="Ganti Tema">
+        🌙 Dark Mode
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="section hero">
+    <h1>Halo, Saya [Nama Kamu]</h1>
+    <p>Web Developer & Mahasiswa Informatika</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2>Tentang Saya</h2>
+    <p>Saya sedang belajar pengembangan web modern menggunakan HTML, CSS, dan JavaScript.</p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <h2>Proyek Saya</h2>
+    <div class="project-grid">
+      <div class="card">
+        <h3>Website Portofolio</h3>
+        <p>Website responsif dengan fitur Dark Mode dan form interaktif.</p>
+      </div>
+      <div class="card">
+        <h3>Landing Page Produk</h3>
+        <p>Desain modern dan mobile-friendly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <h2>Hubungi Saya</h2>
+    <form id="contact-form" class="contact-form">
+      <label for="nama">Nama:</label>
+      <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required />
+
+      <label for="pesan">Pesan:</label>
+      <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesan Anda..." required></textarea>
+
+      <button type="submit" class="submit-btn">Kirim Pesan</button>
+    </form>
+
+    <!-- Wadah Pesan Konfirmasi (Muncul lewat JS) -->
+    <div id="form-message" class="form-message" aria-live="polite"></div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 [Nama Kamu] - HITLAB</p>
+  </footer>
+
+  <!-- Menghubungkan JavaScript tepat sebelum penutup body -->
+  <script src="script.js"></script>
+</body>
+</html>
