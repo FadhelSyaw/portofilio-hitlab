@@ -1,81 +1,179 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portofolio | HITLAB</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Fadhel Syauqii Saputro</title>
+
+  <!-- Google Fonts: Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS eksternal -->
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Navigasi -->
-  <header>
-    <nav class="navbar">
-      <div class="logo">PortofolioKu</div>
-      <ul class="nav-links">
-        <li><a href="#home">Beranda</a></li>
-        <li><a href="#about">Tentang</a></li>
-        <li><a href="#projects">Proyek</a></li>
-        <li><a href="#contact">Kontak</a></li>
-      </ul>
-      <!-- Tombol Dark Mode -->
-      <button id="theme-toggle" class="theme-btn" aria-label="Ganti Tema">
-        🌙 Dark Mode
-      </button>
-    </nav>
-  </header>
 
-  <!-- Hero Section -->
-  <section id="home" class="section hero">
-    <h1>Halo, Saya [Nama Kamu]</h1>
-    <p>Web Developer & Mahasiswa Informatika</p>
-  </section>
-
-  <!-- About Section -->
-  <section id="about" class="section">
-    <h2>Tentang Saya</h2>
-    <p>Saya sedang belajar pengembangan web modern menggunakan HTML, CSS, dan JavaScript.</p>
-  </section>
-
-  <!-- Projects Section -->
-  <section id="projects" class="section">
-    <h2>Proyek Saya</h2>
-    <div class="project-grid">
-      <div class="card">
-        <h3>Website Portofolio</h3>
-        <p>Website responsif dengan fitur Dark Mode dan form interaktif.</p>
-      </div>
-      <div class="card">
-        <h3>Landing Page Produk</h3>
-        <p>Desain modern dan mobile-friendly.</p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero">Fadhel S.S.</a>
+      <div class="header-actions">
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a href="#hero">Beranda</a></li>
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#skill">Skill</a></li>
+          <li><a href="#proyek">Proyek</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Ganti tema">Mode Gelap</button>
       </div>
     </div>
-  </section>
+  </header>
 
-  <!-- Contact Section -->
-  <section id="contact" class="section">
-    <h2>Hubungi Saya</h2>
-    <form id="contact-form" class="contact-form">
-      <label for="nama">Nama:</label>
-      <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required />
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="container">
+        <p class="hero-sub">Mahasiswa Sistem Informasi</p>
+        <h1>Halo, saya Fadhel Syauqii Saputro</h1>
+        <p class="hero-text">
+          Saya sedang belajar membangun aplikasi dan website, mulai dari dasar
+          pemrograman sampai pengembangan web.
+        </p>
+        <a class="btn" href="#proyek">Lihat proyek</a>
+      </div>
+    </section>
 
-      <label for="email">Email:</label>
-      <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required />
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>Tentang saya</h2>
+        <article class="about-box">
+          <p>
+            Nama saya Fadhel Syauqii Saputro, mahasiswa Program Studi Sistem
+            Informasi, Fakultas Sains dan Teknologi. Saya tertarik pada dunia
+            pemrograman dan sedang aktif belajar Python serta pengembangan web
+            melalui Tech Class Web Dev 2026 (Hitlab).
+          </p>
+          <p>
+            Tujuan saya adalah terus berlatih lewat proyek-proyek kecil agar
+            kemampuan saya semakin kuat.
+          </p>
+        </article>
+      </div>
+    </section>
 
-      <label for="pesan">Pesan:</label>
-      <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesan Anda..." required></textarea>
+    <!-- SKILL -->
+    <section id="skill" class="section section-alt">
+      <div class="container">
+        <h2>Skill</h2>
 
-      <button type="submit" class="submit-btn">Kirim Pesan</button>
-    </form>
+        <!-- Kartu skill -->
+        <div class="skill-grid">
+          <article class="card skill-card">
+            <h3>HTML</h3>
+            <p>Menyusun struktur halaman dengan tag semantik.</p>
+          </article>
+          <article class="card skill-card">
+            <h3>CSS</h3>
+            <p>Layout Flexbox dan Grid, serta tampilan responsif.</p>
+          </article>
+          <article class="card skill-card">
+            <h3>Python</h3>
+            <p>Dasar pemrograman: variabel, list, dictionary, dan set.</p>
+          </article>
+        </div>
 
-    <!-- Wadah Pesan Konfirmasi (Muncul lewat JS) -->
-    <div id="form-message" class="form-message" aria-live="polite"></div>
-  </section>
+        <!-- Tabel skill -->
+        <div class="table-wrap">
+          <table>
+            <caption>Ringkasan tingkat kemampuan</caption>
+            <thead>
+              <tr>
+                <th scope="col">Skill</th>
+                <th scope="col">Level</th>
+                <th scope="col">Keterangan</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>HTML</td>
+                <td>Pemula</td>
+                <td>Struktur halaman dan form</td>
+              </tr>
+              <tr>
+                <td>CSS</td>
+                <td>Pemula</td>
+                <td>Layout, tipografi, responsif</td>
+              </tr>
+              <tr>
+                <td>Python</td>
+                <td>Pemula</td>
+                <td>Dasar pemrograman</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
 
-  <footer>
-    <p>&copy; 2026 [Nama Kamu] - HITLAB</p>
+    <!-- PROYEK -->
+    <section id="proyek" class="section">
+      <div class="container">
+        <h2>Proyek</h2>
+        <div class="project-grid">
+          <article class="card project-card">
+            <h3>Portofolio Web</h3>
+            <p>Halaman portofolio pribadi dari Tech Class Web Dev 2026 (Hitlab).</p>
+            <a class="card-link" href="https://github.com/FadhelSyaw/portofilio-hitlab" target="_blank" rel="noopener">Lihat repositori</a>
+          </article>
+          <article class="card project-card">
+            <h3>Latihan Python</h3>
+            <p>Kumpulan latihan dasar Python dari variabel sampai dictionary.</p>
+            <a class="card-link" href="#" target="_blank" rel="noopener">Lihat proyek</a>
+          </article>
+          <article class="card project-card">
+            <h3>Konversi Bilangan</h3>
+            <p>Latihan konversi biner, oktal, desimal, dan heksadesimal.</p>
+            <a class="card-link" href="#" target="_blank" rel="noopener">Lihat proyek</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak" class="section section-alt">
+      <div class="container">
+        <h2>Kontak</h2>
+        <form class="contact-form" action="#" method="post">
+          <div class="form-group">
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" name="nama" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn">Kirim pesan</button>
+        </form>
+        <p id="konfirmasi" class="konfirmasi" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Fadhel Syauqii Saputro. Sistem Informasi, Fakultas Sains dan Teknologi.</p>
+    </div>
   </footer>
 
-  <!-- Menghubungkan JavaScript tepat sebelum penutup body -->
   <script src="script.js"></script>
 </body>
 </html>
