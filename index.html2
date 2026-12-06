@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio - Fadhel</title>
+  <!-- 1. Menghubungkan Google Fonts (Montserrat) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <!-- 2. Menghubungkan file CSS eksternal -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigasi -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">PortofolioKu</div>
+      <ul class="nav-links">
+        <li><a href="#hero">Beranda</a></li>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#proyek">Proyek</a></li>
+        <li><a href="#skill">Skill</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <h1>Halo, Saya Fadhel</h1>
+      <p>Web Developer Pemula &amp; Anggota HITLAB</p>
+      <a href="#proyek" class="btn">Lihat Proyek Saya</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="container">
+      <h2>Tentang Saya</h2>
+      <p>Saya adalah mahasiswa/pelajar yang antusias belajar pengembangan web modern menggunakan HTML, CSS, dan JavaScript untuk membangun antarmuka yang responsif dan ramah pengguna.</p>
+    </section>
+
+    <!-- Section Proyek (Minimal 3 Kartu) -->
+    <section id="proyek" class="container">
+      <h2>Proyek Saya</h2>
+      <div class="proyek-grid">
+        <article class="card">
+          <h3>Website Portofolio</h3>
+          <p>Halaman profil pribadi responsif yang dibuat menggunakan HTML semantik dan CSS Flexbox/Grid.</p>
+          <a href="#" class="btn-card">Lihat Detail</a>
+        </article>
+
+        <article class="card">
+          <h3>Aplikasi Daftar Tugas</h3>
+          <p>Aplikasi web sederhana untuk mencatat dan mengelola jadwal kegiatan harian secara terstruktur.</p>
+          <a href="#" class="btn-card">Lihat Detail</a>
+        </article>
+
+        <article class="card">
+          <h3>Landing Page Produk</h3>
+          <p>Desain halaman promosi modern dengan tata letak bersih dan tombol aksi yang interaktif.</p>
+          <a href="#" class="btn-card">Lihat Detail</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section Skill (Kartu + Tabel Skill dari tugas sebelumnya) -->
+    <section id="skill" class="container">
+      <h2>Keahlian (Skill)</h2>
+      <div class="skill-card">
+        <table>
+          <thead>
+            <tr>
+              <th>Teknologi</th>
+              <th>Tingkat</th>
+              <th>Keterangan</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>HTML5</td>
+              <td>Menengah</td>
+              <td>Struktur semantik &amp; formulir web</td>
+            </tr>
+            <tr>
+              <td>CSS3</td>
+              <td>Menengah</td>
+              <td>Flexbox, Grid, dan Responsive Design</td>
+            </tr>
+            <tr>
+              <td>Git &amp; GitHub</td>
+              <td>Dasar</td>
+              <td>Version control &amp; GitHub Pages</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section Kontak (Form dengan atribut required) -->
+    <section id="kontak" class="container">
+      <h2>Hubungi Saya</h2>
+      <form class="contact-form" action="#" method="post">
+        <label for="nama">Nama Lengkap</label>
+        <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required>
+
+        <label for="pesan">Pesan</label>
+        <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesan Anda..." required></textarea>
+
+        <button type="submit" class="btn">Kirim Pesan</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Fadhel - HITLAB Portfolio</p>
+  </footer>
+
+</body>
+</html>

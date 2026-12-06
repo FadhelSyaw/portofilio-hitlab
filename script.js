@@ -1,88 +1,53 @@
-const form = document.querySelector("#todo-form");
-const input = document.querySelector("#todo-input");
-const list = document.querySelector("#todo-list");
-const message = document.querySelector("#message");
 
-// Menyimpan data tugas
-let todos = JSON.parse(localStorage.getItem("todos")) || [];
+const themeToggleBtn = document.getElementById('theme-toggle');
+const body = document.body;
 
-// Fungsi menyimpan data
-function saveTodos() {
-    localStorage.setItem("todos", JSON.stringify(todos));
-}
-
-// Menampilkan daftar tugas
-function renderTodos() {
-    list.innerHTML = "";
-
-    todos.forEach((todo) => {
-        const li = document.createElement("li");
-
-        const checkbox = document.createElement("input");
-        checkbox.type = "checkbox";
-        checkbox.checked = todo.completed;
-
-        const span = document.createElement("span");
-        span.textContent = todo.text;
-
-        if (todo.completed) {
-            span.classList.add("completed");
-        }
-
-        // Menandai tugas selesai
-        checkbox.addEventListener("change", () => {
-            todo.completed = checkbox.checked;
-            saveTodos();
-            renderTodos();
-        });
-
-        // Tombol hapus
-        const deleteButton = document.createElement("button");
-        deleteButton.textContent = "Hapus";
-
-        deleteButton.addEventListener("click", () => {
-            todos = todos.filter(item => item.id !== todo.id);
-            saveTodos();
-            renderTodos();
-        });
-
-        li.append(checkbox, span, deleteButton);
-        list.appendChild(li);
-    });
-}
-
-// Menambahkan tugas
-form.addEventListener("submit", (event) => {
-    event.preventDefault();
-
-    const task = input.value.trim();
-
-    // Validasi input kosong
-    if (task === "") {
-        message.textContent = "Tugas tidak boleh kosong!";
-        return;
+const toggleDarkMode = () => {
+    body.classList.toggle('dark-mode');
+    
+    // Ubah teks tombol sesuai mode aktif
+    if (body.classList.contains('dark-mode')) {
+        themeToggleBtn.textContent = '☀️ Light Mode';
+    } else {
+        themeToggleBtn.textContent = '🌙 Dark Mode';
     }
+};
 
-    message.textContent = "";
+themeToggleBtn.addEventListener('click', toggleDarkMode);
 
-    const newTodo = {
-        id: Date.now(),
-        text: task,
-        completed: false
-    };
 
-    todos.push(newTodo);
 
-    saveTodos();
-    renderTodos();
+const contactForm = document.getElementById('contact-form');
+const formMessage = document.getElementById('form-message');
 
-    input.value = "";
+contactForm.addEventListener('submit', (event) => {
+    
+    event.preventDefault();
+    
+    const userName = document.getElementById('name').value;
+    
+   
+    formMessage.textContent = `Halo ${userName}, pesan Anda berhasil terkirim!`;
+    formMessage.style.display = 'block';
+    
+ 
+    contactForm.reset();
 });
 
-// Menghilangkan pesan ketika mengetik
-input.addEventListener("input", () => {
-    message.textContent = "";
-});
 
-// Menampilkan data saat halaman dibuka
-renderTodos();
+const navLinks = document.querySelectorAll('nav a[href^="#"]');
+
+navLinks.forEach((link) => {
+    link.addEventListener('click', function(event) {
+        event.preventDefault();
+        
+        const targetId = this.getAttribute('href');
+        const targetSection = document.querySelector(targetId);
+        
+        if (targetSection) {
+            targetSection.scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+    });
+});
